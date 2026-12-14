@@ -1,0 +1,32 @@
+### New game project
+
+### Brainstorming and designing phase
+
+so work in progress
+
+# Targetd stack
+
+Layer What it does C# tool
+Game client Runs on the PC, renders, handles input Unity
+Game server Authoritative state, matchmaking, scoring ASP.NET Core
+Database Players, scores, sessions EF Core + SQLite/Postgres
+Realtime channel Push updates to the client SignalR (WebSockets, C#'s version)
+Auth Who is this player ASP.NET Identity or JWT
+Deployment Run it somewhere Docker, or a VPS
+
+# The shape:
+
+Part What it does
+Lobby Players create/join a game by code
+Match Two players, turn order, move validation
+State The server owns the board; the client only renders it
+Realtime SignalR pushes the updated board to both players
+Persistence Finished games + win/loss record in the database
+Auth A simple username/password or just a display name
+
+# Gaols
+
+1. existing game with a twist
+2. a unique game
+3. backend server must
+4. pvp
