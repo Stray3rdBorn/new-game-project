@@ -32,3 +32,4 @@
 2. A unique game
 3. Backend server must exist
 4. PvP (player vs player)
+5. Singple player option vs AI (or not)
